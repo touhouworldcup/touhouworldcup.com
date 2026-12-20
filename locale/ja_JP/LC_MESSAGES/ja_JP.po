@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2026-08-03 12:27+0900\n"
-"PO-Revision-Date: 2026-08-03 12:28+0900\n"
+"POT-Creation-Date: 2026-12-20 17:15+0100\n"
+"PO-Revision-Date: 2026-12-20 17:16+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: ja_JP\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-Basepath: ../../..\n"
 "X-Poedit-SearchPath-0: index.php\n"
 "X-Poedit-SearchPath-1: credits.php\n"
@@ -23,12 +23,13 @@ msgstr ""
 "X-Poedit-SearchPath-8: js/index.js\n"
 "X-Poedit-SearchPath-9: php/body.php\n"
 "X-Poedit-SearchPath-10: art.php\n"
+"X-Poedit-SearchPath-11: php/body.php\n"
 
-#: art.php:2 art.php:382
+#: art.php:2 art.php:388
 msgid "Artworks"
 msgstr "エンドカード"
 
-#: credits.php:2 credits.php:12 php/body.php:14
+#: credits.php:2 credits.php:12 php/body.php:15
 msgid "Credits"
 msgstr "クレジット"
 
@@ -68,7 +69,7 @@ msgstr "：スペイン語"
 msgid "Artwork:"
 msgstr "作品："
 
-#: index.php:19
+#: index.php:20
 msgid ""
 "<strong>Touhou World Cup (TWC)</strong> is an annual international Touhou "
 "shooting game competition, first held in 2020 and held every year since. It "
@@ -78,7 +79,7 @@ msgstr ""
 "開催されている東方シューティングゲーム(以下STG)の非公式国際大会です。世界中の"
 "東方プレイヤーコミュニティによって主催されています。"
 
-#: index.php:23
+#: index.php:24
 msgid ""
 "Three teams duke it out on Lunatic and Extra mode, playing on live streams "
 "and playing both high score and survival."
@@ -86,19 +87,19 @@ msgstr ""
 "各試合は3チームのオンライン同時並走により行われ、難易度Lunatic、Extraのスコア"
 "アタック部門やサバイバル部門で競い合います。"
 
-#: index.php:26
+#: index.php:27
 msgid "See below for official communication channels."
 msgstr "チャンネルは以下からご参照ください。"
 
-#: index.php:29
+#: index.php:30
 msgid "TWC Starts In:"
 msgstr "TWC開催まで："
 
-#: index.php:30
+#: index.php:31
 msgid "Next Match:"
 msgstr "次の試合："
 
-#: index.php:32
+#: index.php:33
 msgid ""
 "Currently ongoing: <a class=\"match_link\" href=\"https://twitch.tv/"
 "touhou_replay_showcase\" target=\"_blank\">"
@@ -106,67 +107,67 @@ msgstr ""
 "現在進行中：<a class=\"match_link\" href=\"https://www.youtube.com/@TWC_JP/"
 "live\" target=\"_blank\">"
 
-#: index.php:37
+#: index.php:38
 msgid "Live Streams"
 msgstr "Live Streams"
 
-#: index.php:39
+#: index.php:40
 msgid "English Commentary Stream"
 msgstr "Twitch(英語)"
 
-#: index.php:42
+#: index.php:43
 msgid "Japanese Commentary Stream"
 msgstr "YouTube(日本語)"
 
-#: index.php:45
+#: index.php:46
 msgid "Spanish Commentary Stream"
 msgstr "YouTube(スペイン語)"
 
-#: index.php:48
+#: index.php:49
 msgid "Chinese Commentary Stream"
 msgstr "bilibili(中国語)"
 
-#: index.php:52
+#: index.php:53
 msgid "Social Media"
 msgstr "SNS"
 
-#: index.php:55
+#: index.php:56
 msgid "English Bluesky"
 msgstr "Bluesky<br>(英語)"
 
-#: index.php:58
+#: index.php:59
 msgid "English Twitter"
 msgstr "Twitter<br>(英語)"
 
-#: index.php:63
+#: index.php:64
 msgid "Japanese Bluesky"
 msgstr "Bluesky<br>(日本語)"
 
-#: index.php:66
+#: index.php:67
 msgid "Japanese Twitter"
 msgstr "Twitter<br>(日本語)"
 
-#: index.php:71
+#: index.php:72
 msgid "Spanish Bluesky"
 msgstr "Bluesky<br>(スペイン語)"
 
-#: index.php:74
+#: index.php:75
 msgid "Spanish Twitter"
 msgstr "Twitter<br>(スペイン語)"
 
-#: index.php:79
+#: index.php:80
 msgid "Videos"
 msgstr "Archives"
 
-#: index.php:81
+#: index.php:82
 msgid "English YouTube Channel"
 msgstr "YouTube(英語)"
 
-#: index.php:84
+#: index.php:85
 msgid "Japanese YouTube Channel"
 msgstr "YouTube(日本語)"
 
-#: index.php:87
+#: index.php:88
 msgid "Spanish YouTube Channel"
 msgstr "YouTube(スペイン語)"
 
@@ -186,64 +187,77 @@ msgstr ""
 msgid "s"
 msgstr ""
 
-#: php/body.php:6
+#: php/body.php:1
+msgid ""
+"<a href=\"https://bsky.app/profile/touhouworldcup.com/post/"
+"3n522tdyxkc27\">Touhou World Cup's English and Japanese YouTube channels, "
+"and the Paradise of Boundaries YouTube channels, were terminated due to DMCA "
+"takedowns from a malicious actor. We are aware of this and are working to "
+"address this.</a>"
+msgstr ""
+"<a href=\"https://bsky.app/profile/touhouworldcup.com/post/3n522tdyxkc27\">東"
+"方ワールドカップのEN支部及び日本支部のYouTubeチャンネル、及びthe Paradise of "
+"BoundariesのYouTubeチャンネルは悪意のある人物によるDMCAテイクダウンによって停"
+"止しています。我々はこれを認知しており、現在対応を進めております。</a>"
+
+#: php/body.php:7
 msgid "Language"
 msgstr "言語"
 
-#: php/body.php:8 rules.php:2 rules.php:12
+#: php/body.php:9 rules.php:2 rules.php:12
 msgid "Rules"
 msgstr "ルール"
 
-#: php/body.php:9 schedule.php:2 schedule.php:33
+#: php/body.php:10 schedule.php:2 schedule.php:32
 msgid "Schedule"
 msgstr "スケジュール"
 
-#: php/body.php:10 results.php:2 results.php:57
+#: php/body.php:11 results.php:2 results.php:58
 msgid "Past Results"
 msgstr "過去の試合結果"
 
-#: php/body.php:11 rules.php:34 twcscore.php:2 twcscore.php:165
-#: twcscore.php:168
+#: php/body.php:12 rules.php:34 twcscore.php:2 twcscore.php:163
+#: twcscore.php:166
 msgid "TWCScore"
 msgstr "TWCスコア"
 
-#: php/body.php:12
+#: php/body.php:13
 msgid "Art"
 msgstr "エンドカード"
 
-#: php/body.php:13
+#: php/body.php:14
 msgid "Clips"
 msgstr "クリップ"
 
-#: php/body.php:18 php/body.php:43
+#: php/body.php:19 php/body.php:44
 msgid "Flag of the United Kingdom"
 msgstr ""
 
-#: php/body.php:21 php/body.php:46
+#: php/body.php:22 php/body.php:47
 msgid "Flag of the United States"
 msgstr ""
 
-#: php/body.php:24 php/body.php:49
+#: php/body.php:25 php/body.php:50
 msgid "Flag of Japan"
 msgstr ""
 
-#: php/body.php:27 php/body.php:52
+#: php/body.php:28 php/body.php:53
 msgid "Flag of the P.R.C."
 msgstr ""
 
-#: php/body.php:30 php/body.php:55
+#: php/body.php:31 php/body.php:56
 #, fuzzy
 #| msgid ": Russian"
 msgid "Flag of Russia"
 msgstr "：ロシア語"
 
-#: php/body.php:33 php/body.php:58
+#: php/body.php:34 php/body.php:59
 #, fuzzy
 #| msgid ": German"
 msgid "Flag of Germany"
 msgstr "：ドイツ語"
 
-#: php/body.php:36 php/body.php:61
+#: php/body.php:37 php/body.php:62
 msgid "Flag of Spain"
 msgstr ""
 
@@ -255,11 +269,11 @@ msgstr "（"
 msgid ")"
 msgstr "）"
 
-#: php/table_func.php:198
+#: php/table_func.php:205
 msgid "Exhibition Matches"
 msgstr "エキシビション"
 
-#: php/table_func.php:222 results.php:109 schedule.php:70
+#: php/table_func.php:229 results.php:111 schedule.php:69
 msgid "Team "
 msgstr ""
 
@@ -303,11 +317,11 @@ msgstr "咲夜＆レミリア"
 msgid "YoumuYuyuko"
 msgstr "妖夢＆幽々子"
 
-#: php/translations.php:17 twcscore.php:90
+#: php/translations.php:17 twcscore.php:88
 msgid "Reimu"
 msgstr "霊夢"
 
-#: php/translations.php:18 twcscore.php:93
+#: php/translations.php:18 twcscore.php:91
 msgid "Marisa"
 msgstr "魔理沙"
 
@@ -339,7 +353,7 @@ msgstr "幽々子"
 msgid "Reisen"
 msgstr "鈴仙"
 
-#: php/translations.php:27 twcscore.php:91
+#: php/translations.php:27 twcscore.php:89
 msgid "Cirno"
 msgstr "チルノ"
 
@@ -355,7 +369,7 @@ msgstr "ミスティア"
 msgid "Tewi"
 msgstr "てゐ"
 
-#: php/translations.php:31 twcscore.php:92
+#: php/translations.php:31 twcscore.php:90
 msgid "Aya"
 msgstr "文"
 
@@ -791,7 +805,7 @@ msgstr "はたて"
 msgid "Seija"
 msgstr "正邪"
 
-#: results.php:59 schedule.php:49
+#: results.php:60 schedule.php:48
 msgid ""
 "Your time zone was detected as <strong id=\"timezone\">UTC+0000 (Coordinated "
 "Universal Time)</strong>."
@@ -799,57 +813,57 @@ msgstr ""
 "表示されているタイムゾーンは<strong id=\"timezone\">UTC+0000（協定世界時）</"
 "strong>です。"
 
-#: results.php:62 schedule.php:52
+#: results.php:63 schedule.php:51
 msgid ""
 "Daylight Saving Time (also known as Summer Time or DST) is taken into "
 "account automatically."
 msgstr ""
 
-#: results.php:75 schedule.php:54
+#: results.php:77 schedule.php:53
 msgid "Show Results"
 msgstr "試合結果を表示"
 
-#: results.php:76 schedule.php:55
+#: results.php:78 schedule.php:54
 msgid "Hide Results"
 msgstr "試合結果を非表示"
 
-#: results.php:97
+#: results.php:99
 msgid "Final tally:"
 msgstr "最終獲得ポイント："
 
-#: results.php:109 schedule.php:70
+#: results.php:111 schedule.php:69
 msgid " points"
 msgstr "ポイント"
 
-#: results.php:126 schedule.php:86
+#: results.php:128 schedule.php:85
 msgid "Date / Time"
 msgstr "試合開始日時"
 
-#: results.php:127 schedule.php:87 twcscore.php:98
+#: results.php:129 schedule.php:86 twcscore.php:96
 msgid "Category"
 msgstr "カテゴリー"
 
-#: results.php:128 schedule.php:88
+#: results.php:130 schedule.php:87
 msgid "Players"
 msgstr "プレイヤー"
 
-#: results.php:129 schedule.php:89
+#: results.php:131 schedule.php:88
 msgid "Reset Time<br>(minutes)"
 msgstr "制限時間（分）"
 
-#: results.php:130 schedule.php:90 schedule.php:93
+#: results.php:132 schedule.php:89 schedule.php:92
 msgid "Results"
 msgstr "リザルト"
 
-#: results.php:131 schedule.php:91 schedule.php:94
+#: results.php:133 schedule.php:90 schedule.php:93
 msgid "Points"
 msgstr "ポイント"
 
-#: results.php:144
+#: results.php:146
 msgid "Game Over"
 msgstr ""
 
-#: results.php:145 rules.php:155
+#: results.php:147 rules.php:155
 msgid "Back to Top"
 msgstr "上に帰る"
 
@@ -1423,19 +1437,19 @@ msgstr ""
 msgid "Please hide the ending when you reach the end of the game."
 msgstr "クリア後のエンディングは必ず隠してください。"
 
-#: schedule.php:34
+#: schedule.php:33
 msgid "Coming soon!"
 msgstr ""
 
-#: schedule.php:42
+#: schedule.php:41
 msgid "English Commentary Videos"
 msgstr "英語解説アーカイブ"
 
-#: schedule.php:46
+#: schedule.php:45
 msgid "Japanese Commentary Videos"
 msgstr "日本語解説アーカイブ"
 
-#: schedule.php:58
+#: schedule.php:57
 msgid "Current Points:"
 msgstr "獲得ポイント："
 
@@ -1535,146 +1549,146 @@ msgstr "東方錦上京　～ Fossilized Wonders"
 msgid "Shottype / Route"
 msgstr "キャラ"
 
-#: twcscore.php:101 twcscore.php:102
+#: twcscore.php:99 twcscore.php:100
 msgid "Survival"
 msgstr "クリア重視"
 
-#: twcscore.php:104 twcscore.php:105
+#: twcscore.php:102 twcscore.php:103
 msgid "Scoring"
 msgstr "稼ぎ"
 
-#: twcscore.php:111
+#: twcscore.php:109
 msgid "Challenge Bonus"
 msgstr "チャレンジボーナス"
 
-#: twcscore.php:117
+#: twcscore.php:115
 msgid "Misses"
 msgstr "ミス"
 
-#: twcscore.php:118
+#: twcscore.php:116
 msgid "Remaining lives"
 msgstr "残機"
 
-#: twcscore.php:122
+#: twcscore.php:120
 msgid "Unfocus stone"
 msgstr "拡散石"
 
-#: twcscore.php:124 twcscore.php:135 twcscore.php:146
+#: twcscore.php:122 twcscore.php:133 twcscore.php:144
 msgid "Red1"
 msgstr "スカーレットデビル"
 
-#: twcscore.php:125 twcscore.php:136 twcscore.php:147
+#: twcscore.php:123 twcscore.php:134 twcscore.php:145
 msgid "Red2"
 msgstr "クリーチャーレッド"
 
-#: twcscore.php:126 twcscore.php:137 twcscore.php:148
+#: twcscore.php:124 twcscore.php:135 twcscore.php:146
 msgid "Blue1"
 msgstr "スノーブロッサム"
 
-#: twcscore.php:127 twcscore.php:138 twcscore.php:149
+#: twcscore.php:125 twcscore.php:136 twcscore.php:147
 msgid "Blue2"
 msgstr "ブルーシーズン"
 
-#: twcscore.php:128 twcscore.php:139 twcscore.php:150
+#: twcscore.php:126 twcscore.php:137 twcscore.php:148
 msgid "Yellow1"
 msgstr "イエローサブタレイニアン"
 
-#: twcscore.php:129 twcscore.php:140 twcscore.php:151
+#: twcscore.php:127 twcscore.php:138 twcscore.php:149
 msgid "Yellow2"
 msgstr "インペリシャブルムーン"
 
-#: twcscore.php:130 twcscore.php:141 twcscore.php:152
+#: twcscore.php:128 twcscore.php:139 twcscore.php:150
 msgid "Green1"
 msgstr "ビーストハードネス"
 
-#: twcscore.php:131 twcscore.php:142 twcscore.php:153
+#: twcscore.php:129 twcscore.php:140 twcscore.php:151
 msgid "Green2"
 msgstr "シントイズムウィンド"
 
-#: twcscore.php:133
+#: twcscore.php:131
 msgid "Focus stone"
 msgstr "集中石"
 
-#: twcscore.php:144
+#: twcscore.php:142
 msgid "Assist stone"
 msgstr "支援石"
 
-#: twcscore.php:159
+#: twcscore.php:157
 msgid "Input score"
 msgstr "入力のスコア"
 
-#: twcscore.php:162 twcscore.php:167
+#: twcscore.php:160 twcscore.php:165
 msgid "Score"
 msgstr "スコア"
 
-#: twcscore.php:174
+#: twcscore.php:172
 msgid "Duration of Stage 9 Round 1 (seconds)"
 msgstr "最終ステージ1R目の試合時間(秒)"
 
-#: twcscore.php:180
+#: twcscore.php:178
 msgid "Gold medals"
 msgstr "金メダル"
 
-#: twcscore.php:188
+#: twcscore.php:186
 msgid "Difficulty"
 msgstr "難易度"
 
-#: twcscore.php:198
+#: twcscore.php:196
 msgid "Final Stage"
 msgstr "ルート"
 
-#: twcscore.php:200
+#: twcscore.php:198
 msgid "FinalA"
 msgstr "Aルート"
 
-#: twcscore.php:201
+#: twcscore.php:199
 msgid "FinalB"
 msgstr "Bルート"
 
-#: twcscore.php:207
+#: twcscore.php:205
 msgid "Please fill out the category"
 msgstr "カテゴリーを記入してください"
 
-#: twcscore.php:208
+#: twcscore.php:206
 msgid "Please fill out the game"
 msgstr "ゲームを記入してください"
 
-#: twcscore.php:209
+#: twcscore.php:207
 msgid "Please fill out the shottype"
 msgstr "キャラを記入してください"
 
-#: twcscore.php:210
+#: twcscore.php:208
 msgid "Please fill out the miss count"
 msgstr "ミス回数を記入してください"
 
-#: twcscore.php:211
+#: twcscore.php:209
 msgid "Please fill out the score"
 msgstr "スコアを記入してください"
 
-#: twcscore.php:212
+#: twcscore.php:210
 msgid "Please fill out the Final Stage"
 msgstr "ルートを記入してください"
 
-#: twcscore.php:213
+#: twcscore.php:211
 msgid "Please fill out the gold medals"
 msgstr "金メダルを記入してください"
 
-#: twcscore.php:214
+#: twcscore.php:212
 msgid ""
 "FATAL ERROR: wrong type for \"element\" in get_element_val. Please contact "
 "<a href=\"https://bsky.app/profile/maribelhearn42.bsky.social\" "
 "target=\"_blank\">Maribel Hearn</a>"
 msgstr ""
 
-#: twcscore.php:218
+#: twcscore.php:216
 msgid "Calculate"
 msgstr "計算する"
 
-#: twcscore.php:224
+#: twcscore.php:222
 msgid "TWCScore:"
 msgstr "TWCスコア："
 
-#: twcscore.php:225
+#: twcscore.php:223
 msgid "Score:"
 msgstr "スコア："
 
