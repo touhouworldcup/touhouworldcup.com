@@ -1,3 +1,4 @@
+<p class='global_banner'><?php echo _('<a href="https://bsky.app/profile/touhouworldcup.com/post/3n522tdyxkc27">Touhou World Cup\'s English and Japanese YouTube channels, and the Paradise of Boundaries YouTube channels, were terminated due to DMCA takedowns from a malicious actor. We are aware of this and are working to address this.</a>') ?></p>
 <header id="header" class="header">
 <a href="/<?php echo query_string() ?>" class="logo"><img class="banner" src="/assets/banner.png" alt="Touhou World Cup banner"></a>
 <input class="menu-btn" type="radio" name="nav" id="menu-btn">

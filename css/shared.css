@@ -7,7 +7,7 @@ body {
     background: url('/assets/twc_bg.jpg') center no-repeat fixed;
     background-size: cover;
 }
-* {
+*:not(.global_banner a) {
 	color: #fff;
 	text-decoration: none;
 }
@@ -29,10 +29,10 @@ main {
 h1 {
     margin-top: 64px;
 }
-main a {
+main a:not(.global_banner a) {
 	color: #19f;
 }
-header a {
+header a:not(.global_banner a) {
     color: #fff;
 }
 aside {
@@ -216,6 +216,20 @@ td {
 }
 .languages {
     display: none;
+}
+.global_banner {
+    position: sticky;
+    top: 0px;
+    text-align: center;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    margin-top: -15px;
+    z-index: 1000;
+    background-color: #f08080 !important;
+    font-size: 24px;
+    font-weight: bold;
 }
 #language_small {
     display: list-item;
