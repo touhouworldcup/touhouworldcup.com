@@ -228,7 +228,7 @@ td {
     margin-top: -15px;
     z-index: 1000;
     background-color: #f08080 !important;
-    font-size: 24px;
+    font-size: 16px;
     font-weight: bold;
 }
 #language_small {
@@ -269,6 +269,9 @@ td {
 	.moverdowner {
 		height: 58px;
 	}
+    .global_banner {
+        font-size: 24px;
+    }
     #lang_list {
         display: none;
     }
